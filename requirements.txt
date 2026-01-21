@@ -1,0 +1,58 @@
+# Core dependencies
+streamlit>=1.28.0
+
+# LangChain core and community packages
+langchain>=0.1.0
+langchain-community>=0.0.20
+langchain-openai>=0.0.8
+langchain-core>=0.1.0
+
+# Document processing
+pypdf>=4.0.0
+python-docx>=0.8.11
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+lxml>=4.9.0
+
+# Vector stores and embeddings
+faiss-cpu>=1.7.4
+chromadb>=0.4.22
+sentence-transformers>=2.2.2
+
+# OpenAI integration (optional)
+openai>=1.12.0
+
+# HuggingFace integration
+transformers>=4.36.0
+torch>=2.1.0
+tokenizers>=0.15.0
+
+# Text processing
+tiktoken>=0.5.2
+numpy>=1.24.0
+pandas>=2.1.0
+
+# Web scraping
+selenium>=4.15.0
+webdriver-manager>=4.0.1
+
+# Utilities
+python-dotenv>=1.0.0
+typing-extensions>=4.8.0
+pydantic>=2.5.0
+
+# Development and testing (optional)
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+flake8>=6.0.0
+
+# Optional: Cloud vector stores
+# pinecone-client>=2.2.4
+# weaviate-client>=3.25.0
+# redis>=5.0.0
+
+# Optional: Advanced LLM providers
+# anthropic>=0.8.0
+# cohere>=4.0.0
+# huggingface-hub>=0.19.0
